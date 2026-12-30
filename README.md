@@ -1,7 +1,19 @@
 # PolyStrata Monitor — KDE Plasma 6
 
+<table>
+<tr>
+<td>
+
 A native Plasma 6 widget for the PolyStrata telemetry endpoint. It uses QML/QtQuick only; it does not embed Chromium or QtWebEngine.
 
+</td>
+<td>
+
+<img src="https://github.com/user-attachments/assets/28a3d021-84c0-4d89-88e4-aab8fb5e7e20" width="384" alt="PolyStrata Monitor screenshot">
+
+</td>
+</tr>
+</table>
 
 ## Install
 
