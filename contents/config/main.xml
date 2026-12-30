@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name="" />
+  <group name="General">
+    <entry name="endpoint" type="String">
+      <default>http://127.0.0.1:8084/v1/telemetry</default>
+    </entry>
+    <entry name="refreshInterval" type="Int">
+      <default>1500</default>
+    </entry>
+    <entry name="showContext" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showTokenStats" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showHardware" type="Bool">
+      <default>true</default>
+    </entry>
+  </group>
+  <group name="Appearance">
+    <entry name="backgroundColor" type="String">
+      <default>#101820</default>
+    </entry>
+    <entry name="backgroundOpacity" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="headingColor" type="String">
+      <default>#F1F5F8</default>
+    </entry>
+    <entry name="textColor" type="String">
+      <default>#D4DEE5</default>
+    </entry>
+    <entry name="mutedColor" type="String">
+      <default>#91A1AD</default>
+    </entry>
+    <entry name="accentColor" type="String">
+      <default>#25C99A</default>
+    </entry>
+    <entry name="cachedColor" type="String">
+      <default>#28B98B</default>
+    </entry>
+    <entry name="readColor" type="String">
+      <default>#E1A84B</default>
+    </entry>
+    <entry name="answerColor" type="String">
+      <default>#63A7F2</default>
+    </entry>
+  </group>
+</kcfg>
